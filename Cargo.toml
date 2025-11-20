@@ -1,0 +1,14 @@
+[package]
+name = "obsidian-analyzer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+env_logger = "0.11.8"
+log = "0.4.28"
+obsidian-parser = { version = "0.7", features = ["rayon", "petgraph"] }
+petgraph = "0.8.3"
+rayon = "1"
+serde = "1"
+serde_json = "1"
